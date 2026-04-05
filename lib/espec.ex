@@ -14,6 +14,7 @@ defmodule ESpec do
 
       @shared unquote(args)[:shared] || false
       @before_compile ESpec
+      @compile :tuple_calls
 
       import ESpec.Context
 
